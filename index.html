@@ -1,16 +1,347 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Website</title>
-  <style>
-    body { font-family: system-ui, sans-serif; max-width: 650px; margin: 40px auto; padding: 0 20px; line-height: 1.6; }
-    h1 { color: #24292f; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MRECONDEALER | Direct Import Pre-Order Recon Cars Malaysia | Alphard, Vellfire, Lexus</title>
+<meta name="description" content="MRECONDEALER: direct import pre-order recon cars from Japan. Toyota Alphard, Vellfire, Lexus LM500, Land Cruiser, GT-R and more. 0% service charge for cash, original auction report, full duty paid. WhatsApp Sam 014-655 1155.">
+<meta name="keywords" content="recon car Malaysia, pre-order recon, Alphard recon, Vellfire recon, Lexus LM500 Malaysia, Japan import car, auction report, kereta recond, 进口车 马来西亚">
+<meta property="og:title" content="MRECONDEALER — Direct Import Pre-Order Recon Cars">
+<meta property="og:description" content="Pre-order your recon car direct from Japan. Original auction report, original mileage, full duty paid.">
+<meta property="og:image" content="assets/cars/alphard.webp">
+<meta name="theme-color" content="#0e0e0e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,300..800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"AutoDealer",
+  "name":"MRECONDEALER",
+  "description":"Direct import pre-order recon cars from Japan, with original auction reports and full duty paid.",
+  "url":"https://samyap.github.io/mrecondealer/",
+  "telephone":"+60146551155",
+  "areaServed":"Malaysia"
+}
+</script>
+<style>
+:root{--black:#0e0e0e;--black2:#181818;--white:#fff;--off:#f4f4f2;--grey:#8a8a8a;--line:rgba(255,255,255,.14);--red:#d7261e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:'Archivo',system-ui,sans-serif;font-stretch:100%;background:var(--white);color:var(--black);overflow-x:clip}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1240px,90%);margin:0 auto}
+.wide{font-stretch:125%;text-transform:uppercase;letter-spacing:.02em}
+.kicker{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:500}
+
+/* nav */
+header{position:fixed;inset:0 0 auto;z-index:50;background:var(--black);color:#fff;height:58px}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between}
+.logo{font-stretch:125%;font-weight:800;font-size:1.05rem;letter-spacing:.06em}
+.logo b{color:var(--red)}
+.nav ul{display:flex;gap:34px;list-style:none;font-stretch:125%;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.nav ul a{opacity:.85;position:relative}.nav ul a:hover{opacity:1}
+.nav ul a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:2px;background:var(--red);transition:width .3s}
+.nav ul a:hover::after{width:100%}
+.nav .right{font-stretch:125%;font-size:.72rem;font-weight:600;letter-spacing:.1em}
+.burger{display:none;background:none;border:0;color:#fff;font-size:1.4rem;cursor:pointer}
+
+/* hero */
+.hero{height:100vh;min-height:640px;background:radial-gradient(80% 60% at 50% 100%,#3a3a3a 0%,#161616 55%,#080808 100%);position:relative;overflow:hidden;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:max(96px,12vh)}
+.hero .glow{position:absolute;top:-10%;left:50%;width:70vw;height:70vw;max-width:1000px;max-height:1000px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(255,255,255,.18),transparent);pointer-events:none}
+.hero .floor{position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(180deg,rgba(255,255,255,.05),transparent 70%);border-top:1px solid rgba(255,255,255,.06)}
+.hero .car{position:absolute;left:50%;bottom:7%;width:min(780px,88vw,calc(40vh * 1.48));transform:translateX(-50%) translateX(60px);opacity:0;animation:drive 1.8s .3s cubic-bezier(.2,.8,.2,1) forwards;filter:drop-shadow(0 40px 40px rgba(0,0,0,.8))}
+.hero .car img{width:100%;display:block}
+.hero .car .refl{position:absolute;left:0;top:100%;width:100%;transform:scaleY(-1);opacity:.14;margin-top:-4px;-webkit-mask-image:linear-gradient(transparent 60%,#000);mask-image:linear-gradient(transparent 60%,#000)}
+@keyframes drive{to{opacity:1;transform:translateX(-50%)}}
+.hero-text{position:relative;z-index:2;text-align:center}
+.hero-text .kicker{opacity:.8;margin-bottom:14px}
+.hero h1{font-size:clamp(2rem,5.4vw,4.4rem);font-weight:700;line-height:1.02}
+.rot{display:inline-block;min-width:4ch;color:#fff;transition:opacity .5s,transform .5s}
+.rot.out{opacity:0;transform:translateY(12px)}
+.btn-o{display:inline-block;margin-top:30px;border:1px solid rgba(255,255,255,.85);padding:16px 54px;font-stretch:125%;font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;transition:background .3s,color .3s}
+.btn-o:hover{background:#fff;color:var(--black)}
+.dots{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);display:flex;gap:12px;align-items:center;z-index:2}
+.dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.5);transition:all .3s}
+.dots i.on{width:14px;height:14px;background:none;border:1.5px solid var(--red)}
+
+/* terms band */
+.terms{background:var(--white);padding:90px 0;border-bottom:1px solid #e6e6e6}
+.terms-grid{display:grid;grid-template-columns:1.1fr 1fr 1fr 1fr;gap:0}
+.terms-grid>div{padding:10px 34px;border-left:1px solid #e3e3e3}
+.terms-grid>div:first-child{border-left:0;padding-left:0}
+.terms h2{font-size:clamp(1.6rem,3vw,2.4rem);font-weight:700;line-height:1.05}
+.big{font-stretch:125%;font-weight:800;font-size:clamp(2.6rem,5vw,4rem);line-height:1}
+.big small{font-size:.32em;font-weight:600;letter-spacing:.08em;color:var(--grey);margin-left:6px}
+.terms p{color:#555;margin-top:10px;font-size:.95rem}
+
+/* models */
+.models{background:var(--off);padding:110px 0}
+.sec-top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:34px}
+.sec-top h2{font-size:clamp(2rem,4.4vw,3.6rem);font-weight:700;line-height:1}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs button{border:1px solid #cfcfcf;background:none;padding:10px 16px;font:600 .7rem 'Archivo',system-ui,sans-serif;font-stretch:125%;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:all .25s}
+.tabs button.on,.tabs button:hover{background:var(--black);color:#fff;border-color:var(--black)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#ddd;border:2px solid #ddd}
+.car-card{background:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:400px;transition:background .4s}
+.car-card.hide{display:none}
+.car-card .ph{height:220px;display:flex;align-items:flex-end;justify-content:center;padding:20px 26px 10px;background:linear-gradient(180deg,#fff,#f0f0ee)}
+.car-card .ph img{max-width:100%;max-height:100%;object-fit:contain;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.car-card .ph svg{width:82%;height:auto;stroke:#1b1b1b;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.75;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.car-card:hover .ph img,.car-card:hover .ph svg{transform:translateX(10px) scale(1.04)}
+.car-card .info{padding:24px 26px 28px;display:flex;flex-direction:column;flex:1}
+.car-card .brand{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--grey);font-weight:600}
+.car-card h3{font-stretch:125%;font-size:1.35rem;font-weight:700;text-transform:uppercase;margin:6px 0 4px;line-height:1.1}
+.car-card .type{font-size:.85rem;color:#666}
+.car-card .go{margin-top:auto;padding-top:22px;display:flex;align-items:center;gap:12px;font-stretch:125%;font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.car-card .go span{width:34px;height:34px;border:1px solid #bbb;border-radius:50%;display:grid;place-items:center;transition:all .3s}
+.car-card:hover .go span{background:var(--red);border-color:var(--red);color:#fff}
+.car-card::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--red);transition:width .5s}
+.car-card:hover::after{width:100%}
+.custom{margin-top:26px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:var(--black);color:#fff;padding:30px 34px}
+.custom p{font-size:1.05rem}.custom p b{font-stretch:125%;text-transform:uppercase}
+
+/* why */
+.why{background:var(--black);color:#fff;padding:120px 0}
+.why h2{font-size:clamp(2rem,4.4vw,3.6rem);font-weight:700;line-height:1;margin-bottom:56px}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.why-grid div{padding:30px 28px 30px 0;border-bottom:1px solid var(--line)}
+.why-grid div:not(:nth-child(3n+1)){padding-left:28px;border-left:1px solid var(--line)}
+.why-grid .n{color:var(--red);font-stretch:125%;font-weight:700;font-size:.8rem;letter-spacing:.14em}
+.why-grid h4{font-stretch:125%;text-transform:uppercase;font-size:1.05rem;margin:10px 0 6px;font-weight:700}
+.why-grid p{color:#aaa;font-size:.92rem;line-height:1.6}
+
+/* story */
+.story{padding:120px 0;background:#fff}
+.story-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:center}
+.story h2{font-size:clamp(1.8rem,3.6vw,2.8rem);font-weight:700;line-height:1.05;margin:14px 0 20px}
+.story p{color:#444;line-height:1.75;margin-bottom:14px}
+.story .zh{color:#666}
+.read{display:inline-flex;align-items:center;gap:12px;margin-top:10px;font-stretch:125%;font-size:.74rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.read span{width:34px;height:34px;border:1px solid #999;border-radius:50%;display:grid;place-items:center;transition:all .3s}
+.read:hover span{background:var(--black);color:#fff}
+.story-visual{position:relative;background:radial-gradient(90% 80% at 50% 90%,#e9e9e7,#cfcfcc);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.story-visual img{width:84%;filter:drop-shadow(0 24px 24px rgba(0,0,0,.25))}
+.badge{position:absolute;left:24px;top:24px;background:var(--black);color:#fff;padding:14px 18px}
+.badge b{display:block;font-stretch:125%;font-size:1.8rem;line-height:1}
+.badge small{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+
+/* tools */
+.tools{display:grid;grid-template-columns:1fr 1fr}
+.tool{position:relative;padding:80px 6%;color:#fff;min-height:320px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.tool:nth-child(1){background:linear-gradient(135deg,#7a0f0b,var(--red))}
+.tool:nth-child(2){background:linear-gradient(135deg,#1b1b1b,#3a3a3a)}
+.tool h3{font-stretch:125%;text-transform:uppercase;font-size:clamp(1.5rem,2.6vw,2.2rem);font-weight:700;line-height:1.05;margin:10px 0 14px}
+.tool p{opacity:.85;max-width:420px}
+.tool .btn-o{align-self:flex-start}
+.tool::before{content:"";position:absolute;right:-80px;top:-80px;width:280px;height:280px;border:60px solid rgba(255,255,255,.08);border-radius:50%;transition:transform 1s}
+.tool:hover::before{transform:scale(1.15) rotate(20deg)}
+
+/* contact */
+.contact{background:var(--black);color:#fff;padding:110px 0 40px}
+.contact-top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;padding-bottom:60px;border-bottom:1px solid var(--line)}
+.contact h2{font-size:clamp(2.2rem,5vw,4.2rem);font-weight:700;line-height:1}
+.contact p{color:#aaa;margin-top:14px;max-width:520px}
+.btn-r{display:inline-flex;align-items:center;gap:12px;background:var(--red);color:#fff;padding:18px 34px;font-stretch:125%;font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;transition:background .3s}
+.btn-r:hover{background:#fff;color:var(--black)}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:30px;font-size:.78rem;color:#888;letter-spacing:.04em}
+.foot a:hover{color:#fff}
+.note{font-size:.72rem;color:#666;margin-top:16px;max-width:900px;line-height:1.6}
+.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(37,211,102,.6);transition:transform .3s}
+.wa:hover{transform:scale(1.08)}.wa svg{width:30px;height:30px;fill:#fff}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(36px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .terms-grid{grid-template-columns:1fr 1fr;row-gap:36px}
+  .terms-grid>div:nth-child(3){border-left:0;padding-left:0}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .why-grid{grid-template-columns:1fr 1fr}
+  .why-grid div,.why-grid div:not(:nth-child(3n+1)){padding:26px 20px 26px 0;border-left:0}
+  .why-grid div:nth-child(2n){padding-left:20px;border-left:1px solid var(--line)}
+  .story-grid,.tools{grid-template-columns:1fr}
+  .nav ul{position:fixed;inset:58px 0 auto;flex-direction:column;gap:0;background:var(--black);display:none}
+  .nav ul.open{display:flex}.nav ul a{display:block;padding:18px 5%}
+  .burger{display:block}.nav .right{display:none}
+}
+@media (max-width:620px){
+  .grid,.why-grid{grid-template-columns:1fr}
+  .why-grid div:nth-child(2n){padding-left:0;border-left:0}
+  .terms-grid{grid-template-columns:1fr}
+  .terms-grid>div{border-left:0;padding-left:0}
+  .hero-text{padding:0 5%}
+  .hero .car{bottom:16%}
+  .btn-o{padding:14px 34px}
+  .tool{padding:60px 7%}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero .car{opacity:1;transform:translateX(-50%)}}
+</style>
 </head>
 <body>
-  <h1>Hello, World!</h1>
-  <p>Welcome to my new website hosted on GitHub Pages.</p>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo"><b>M</b>RECONDEALER</a>
+    <ul id="menu">
+      <li><a href="#models">Models</a></li>
+      <li><a href="#preorder">Pre-Order</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#tools">Calculator</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="right" href="https://wa.me/60146551155?text=Hi%20Sam%2C%20I%27m%20interested%20in%20a%20recon%20car" target="_blank" rel="noopener">WHATSAPP SAM →</a>
+    <button class="burger" aria-label="Menu" onclick="menu.classList.toggle('open')">☰</button>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="glow"></div><div class="floor"></div>
+  <div class="hero-text">
+    <div class="kicker">Direct Import · Japan → Malaysia</div>
+    <h1 class="wide">Pre-order your<br><span class="rot" id="rot">Alphard</span></h1>
+    <a class="btn-o" href="#models">Discover models</a>
+  </div>
+  <div class="car" aria-hidden="true"><img src="assets/cars/alphard.webp" alt=""><img class="refl" src="assets/cars/alphard.webp" alt=""></div>
+  <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i></div>
+</section>
+
+<!-- PRE-ORDER TERMS -->
+<section class="terms" id="preorder">
+  <div class="wrap terms-grid">
+    <div class="rv"><div class="kicker" style="color:var(--red)">Pre-order service charge</div><h2 class="wide" style="margin-top:12px">Simple.<br>Transparent.</h2></div>
+    <div class="rv"><div class="big">0%<small>CASH</small></div><p>Pay in cash and enjoy a 0% service charge.</p></div>
+    <div class="rv"><div class="big">3%<small>LOAN</small></div><p>Only 3% service charge with loan financing.</p></div>
+    <div class="rv"><div class="big">✓<small>TRADE-IN</small></div><p>Trade in your current car towards your next one.</p></div>
+  </div>
+</section>
+
+<!-- MODELS -->
+<section class="models" id="models">
+  <div class="wrap">
+    <div class="sec-top">
+      <div><div class="kicker rv" style="color:var(--red)">The line-up</div><h2 class="wide rv" style="margin-top:12px">Models we import</h2></div>
+      <div class="tabs rv" id="tabs">
+        <button class="on" data-f="all">All</button><button data-f="mpv">MPV</button><button data-f="suv">SUV</button><button data-f="sport">Performance</button>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="custom rv"><p><b>Looking for another model?</b> We source recon and auction cars from Japan on request.</p><a class="btn-r" href="https://wa.me/60146551155?text=Hi%20Sam%2C%20I%27m%20looking%20for%20a%20specific%20recon%20car%3A%20" target="_blank" rel="noopener">Request a car →</a></div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="kicker rv" style="color:var(--red);margin-bottom:12px">Why MRECONDEALER</div>
+    <h2 class="wide rv">Buy recon<br>with confidence</h2>
+    <div class="why-grid">
+      <div class="rv"><span class="n">01</span><h4>Original auction report</h4><p>See the car's original Japanese auction report before you commit.</p></div>
+      <div class="rv"><span class="n">02</span><h4>Original mileage</h4><p>No mileage adjustment. What the report says is what you drive.</p></div>
+      <div class="rv"><span class="n">03</span><h4>Full duty tax paid</h4><p>All import duties settled, so there are no surprises later.</p></div>
+      <div class="rv"><span class="n">04</span><h4>No hidden charges</h4><p>Clear pricing from quote to handover.</p></div>
+      <div class="rv"><span class="n">05</span><h4>Transparent AP report</h4><p>Approved Permit documents shared openly with you.</p></div>
+      <div class="rv"><span class="n">06</span><h4>Strong bank connections</h4><p>We help you apply for financing with our banking partners.</p></div>
+      <div class="rv"><span class="n">07</span><h4>Competitive prices</h4><p>Direct import keeps your price close to the market rate.</p></div>
+      <div class="rv"><span class="n">08</span><h4>Trade-in accepted</h4><p>Use your current car as part payment.</p></div>
+      <div class="rv"><span class="n">09</span><h4>Matched to your lifestyle</h4><p>Tell us how you drive and who you carry. We'll suggest the right car.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="story">
+  <div class="wrap story-grid">
+    <div class="story-visual rv"><img src="assets/cars/alphard.webp" alt="Toyota Alphard 4th generation" loading="lazy"><div class="badge"><b>~220mm</b><small>Step height</small></div></div>
+    <div class="rv">
+      <div class="kicker" style="color:var(--red)">Feature · 4th-gen Alphard / Vellfire</div>
+      <h2 class="wide">Easier boarding for the whole family</h2>
+      <p>The 4th-generation Alphard and Vellfire come with an electric side step (Universal Step). When the sliding door opens, it lowers to about 220&nbsp;mm from the ground, making it easier for elderly passengers and children to get in.</p>
+      <p class="zh">第四代埃尔法／威尔法配备电动踏板（Universal Step），侧滑门开启时自动降至离地约 220 毫米，方便长辈与小孩上下车。</p>
+      <a class="read" href="https://midzone-recon.blogspot.com/" target="_blank" rel="noopener">Read our blog <span>→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section class="tools" id="tools">
+  <a class="tool" href="https://midzone-lifestyle-recon-calculator.base44.app" target="_blank" rel="noopener">
+    <div class="kicker">Plan your budget</div>
+    <h3>Insurance, road tax<br>&amp; loan calculator</h3>
+    <p>Estimate your monthly instalment, insurance and road tax before you pre-order.</p>
+    <span class="btn-o">Open calculator</span>
+  </a>
+  <a class="tool" href="https://midzone-recon.blogspot.com/" target="_blank" rel="noopener">
+    <div class="kicker">News &amp; stock updates</div>
+    <h3>Latest from<br>the blog</h3>
+    <p>Model guides, new arrivals and clearance offers.</p>
+    <span class="btn-o">Read the blog</span>
+  </a>
+</section>
+</main>
+
+<!-- CONTACT -->
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-top">
+      <div>
+        <div class="kicker" style="color:var(--red);margin-bottom:12px">Talk to Sam</div>
+        <h2 class="wide rv">Find your<br>next car</h2>
+        <p>Tell us the model, budget and timeline. We'll check Japan auction stock and send you options with reports.</p>
+      </div>
+      <a class="btn-r" href="https://wa.me/60146551155?text=Hi%20Sam%2C%20I%27d%20like%20to%20pre-order%20a%20recon%20car" target="_blank" rel="noopener">WhatsApp 014-655 1155 →</a>
+    </div>
+    <div class="foot">
+      <div>© <span id="yr">2026</span> MRECONDEALER</div>
+      <div><a href="tel:+60146551155">014-655 1155</a> · Website by <a href="https://midzone.lifestyle/" target="_blank" rel="noopener" style="color:#fff">Midzone Lifestyle</a></div>
+    </div>
+    <p class="note">Car photos are for illustration. Availability, specifications and prices depend on the actual unit sourced from Japan. Loans are subject to bank approval. Brand and model names belong to their respective owners.</p>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/60146551155?text=Hi%20Sam%2C%20I%27m%20interested%20in%20a%20recon%20car" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 10 10 5.2 16 5.2S26.9 10 26.9 15.8 22 26.4 16 26.4zm6-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2s0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.2 1.4 3.4 2.4 3.6 5.8 5c.8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+
+<script>
+const SIL={
+ mpv:'<svg viewBox="0 0 300 120"><path d="M20 92V58c0-8 4-14 12-18l40-18c8-4 16-6 26-6h120c14 0 24 6 30 18l14 28c4 6 6 12 6 18v12H20z"/><path d="M78 24l-30 30h214l-12-24"/><path d="M150 18v36M210 20v34"/><circle cx="74" cy="96" r="16"/><circle cx="234" cy="96" r="16"/><path d="M58 96H20M90 96h128M250 96h18"/></svg>',
+ suv:'<svg viewBox="0 0 300 120"><path d="M18 94V70c0-8 6-12 14-14l38-8 26-26c6-6 14-8 22-8h82c10 0 18 4 24 12l20 26 22 4c8 2 14 8 14 16v12"/><path d="M104 48l20-24h60v24M196 24l22 24"/><circle cx="76" cy="96" r="17"/><circle cx="230" cy="96" r="17"/><path d="M59 96H18M93 96h120M247 96h35"/></svg>',
+ sport:'<svg viewBox="0 0 300 120"><path d="M14 92c0-10 4-16 14-18l46-10 40-22c10-5 20-7 32-7h40c14 0 26 6 36 16l18 18 30 6c8 2 12 8 12 17"/><path d="M110 46l18-14h50c10 0 18 4 24 12l4 6z"/><circle cx="76" cy="94" r="16"/><circle cx="232" cy="94" r="16"/><path d="M60 94H14M92 94h124M248 94h34"/></svg>',
+ sedan:'<svg viewBox="0 0 300 120"><path d="M16 92V76c0-8 6-12 14-14l50-10 36-24c6-4 14-6 22-6h50c12 0 22 4 30 12l24 22 32 6c8 2 12 8 12 16v14"/><path d="M110 50l22-18h48v18M192 32l18 18"/><circle cx="78" cy="94" r="16"/><circle cx="232" cy="94" r="16"/><path d="M62 94H16M94 94h122M248 94h36"/></svg>'
+};
+const CARS=[
+ ['Toyota','Alphard Z','Luxury MPV','mpv','alphard'],['Toyota','Alphard SC','Luxury MPV','mpv','alphard'],
+ ['Toyota','Vellfire Z','Luxury MPV','mpv'],['Toyota','Vellfire ZG','Luxury MPV','mpv'],
+ ['Lexus','LM500','Ultra-luxury MPV','mpv'],['Toyota','Harrier','Premium SUV','suv'],
+ ['Toyota','Land Cruiser','Full-size 4x4 SUV','suv'],['Lexus','RX350','Luxury SUV','suv'],
+ ['Lamborghini','Urus','Super SUV','suv'],['Toyota','GR Yaris','Hot hatch','sport'],
+ ['Honda','Civic Type R','Performance hatchback','sport'],['Nissan','GT-R','Performance coupé','sport'],
+ ['Maserati','MC20 Cielo','Convertible supercar','sport'],['Porsche','On request','Sports & SUV range','sport'],
+ ['Mercedes-Benz','On request','Sedan & SUV range','sedan']
+];
+const WA='https://wa.me/60146551155?text=';
+document.getElementById('grid').innerHTML=CARS.map(([b,m,t,f,img])=>{
+  const sil=f==='sedan'?SIL.sedan:SIL[f];
+  const pic=img?`<img src="assets/cars/${img}.webp" alt="${b} ${m}" loading="lazy">`:sil;
+  const msg=encodeURIComponent(`Hi Sam, I'm interested in the ${b} ${m==='On request'?'(please share available models)':m}. Can you share price & auction options?`);
+  const cat=f==='sedan'?'suv':f;
+  return `<a class="car-card rv" data-f="${cat}" href="${WA+msg}" target="_blank" rel="noopener"><div class="ph">${pic}</div><div class="info"><div class="brand">${b}</div><h3>${m}</h3><div class="type">${t}</div><div class="go"><span>→</span>Enquire price</div></div></a>`}).join('');
+document.querySelectorAll('#tabs button').forEach(btn=>btn.onclick=()=>{
+  document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x===btn));
+  document.querySelectorAll('.car-card').forEach(c=>c.classList.toggle('hide',btn.dataset.f!=='all'&&c.dataset.f!==btn.dataset.f));
+});
+// rotating model name in hero
+const names=['Alphard','Vellfire','LM500','Land Cruiser'],rot=document.getElementById('rot'),dots=[...document.querySelectorAll('#dots i')];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;let ri=0;
+if(!reduce)setInterval(()=>{rot.classList.add('out');setTimeout(()=>{ri=(ri+1)%names.length;rot.textContent=names[ri];dots.forEach((d,i)=>d.classList.toggle('on',i===ri));rot.classList.remove('out')},450)},3000);
+const menu=document.getElementById('menu');menu.querySelectorAll('a').forEach(a=>a.onclick=()=>menu.classList.remove('open'));
+document.getElementById('yr').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;
+  const sib=[...e.target.parentElement.children].filter(c=>c.classList.contains('rv'));
+  e.target.style.transitionDelay=(Math.max(sib.indexOf(e.target),0)%3)*.1+'s';e.target.classList.add('in');io.unobserve(e.target)}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
 </body>
 </html>
