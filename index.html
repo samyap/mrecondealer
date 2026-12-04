@@ -24,160 +24,7 @@
   "areaServed":"Malaysia"
 }
 </script>
-<style>
-:root{--black:#0e0e0e;--black2:#181818;--white:#fff;--off:#f4f4f2;--grey:#8a8a8a;--line:rgba(255,255,255,.14);--red:#d7261e}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;overflow-x:clip}
-body{font-family:'Archivo',system-ui,sans-serif;font-stretch:100%;background:var(--white);color:var(--black);overflow-x:clip}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1240px,90%);margin:0 auto}
-.wide{font-stretch:125%;text-transform:uppercase;letter-spacing:.02em}
-.kicker{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:500}
-
-/* nav */
-header{position:fixed;inset:0 0 auto;z-index:50;background:var(--black);color:#fff;height:58px}
-.nav{height:100%;display:flex;align-items:center;justify-content:space-between}
-.logo{font-stretch:125%;font-weight:800;font-size:1.05rem;letter-spacing:.06em}
-.logo b{color:var(--red)}
-.nav ul{display:flex;gap:34px;list-style:none;font-stretch:125%;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
-.nav ul a{opacity:.85;position:relative}.nav ul a:hover{opacity:1}
-.nav ul a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:2px;background:var(--red);transition:width .3s}
-.nav ul a:hover::after{width:100%}
-.nav .right{font-stretch:125%;font-size:.72rem;font-weight:600;letter-spacing:.1em}
-.burger{display:none;background:none;border:0;color:#fff;font-size:1.4rem;cursor:pointer}
-
-/* hero */
-.hero{height:100vh;min-height:640px;background:radial-gradient(80% 60% at 50% 100%,#3a3a3a 0%,#161616 55%,#080808 100%);position:relative;overflow:hidden;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:max(96px,12vh)}
-.hero .glow{position:absolute;top:-10%;left:50%;width:70vw;height:70vw;max-width:1000px;max-height:1000px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(255,255,255,.18),transparent);pointer-events:none}
-.hero .floor{position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(180deg,rgba(255,255,255,.05),transparent 70%);border-top:1px solid rgba(255,255,255,.06)}
-.hero .car{position:absolute;left:50%;bottom:7%;width:min(780px,88vw,calc(40vh * 1.48));transform:translateX(-50%) translateX(60px);opacity:0;animation:drive 1.8s .3s cubic-bezier(.2,.8,.2,1) forwards;filter:drop-shadow(0 40px 40px rgba(0,0,0,.8))}
-.hero .car img{width:100%;display:block}
-.hero .car .refl{position:absolute;left:0;top:100%;width:100%;transform:scaleY(-1);opacity:.14;margin-top:-4px;-webkit-mask-image:linear-gradient(transparent 60%,#000);mask-image:linear-gradient(transparent 60%,#000)}
-@keyframes drive{to{opacity:1;transform:translateX(-50%)}}
-.hero-text{position:relative;z-index:2;text-align:center}
-.hero-text .kicker{opacity:.8;margin-bottom:14px}
-.hero h1{font-size:clamp(2rem,5.4vw,4.4rem);font-weight:700;line-height:1.02}
-.rot{display:inline-block;min-width:4ch;color:#fff;transition:opacity .5s,transform .5s}
-.rot.out{opacity:0;transform:translateY(12px)}
-.btn-o{display:inline-block;margin-top:30px;border:1px solid rgba(255,255,255,.85);padding:16px 54px;font-stretch:125%;font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;transition:background .3s,color .3s}
-.btn-o:hover{background:#fff;color:var(--black)}
-.dots{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);display:flex;gap:12px;align-items:center;z-index:2}
-.dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.5);transition:all .3s}
-.dots i.on{width:14px;height:14px;background:none;border:1.5px solid var(--red)}
-
-/* terms band */
-.terms{background:var(--white);padding:90px 0;border-bottom:1px solid #e6e6e6}
-.terms-grid{display:grid;grid-template-columns:1.1fr 1fr 1fr 1fr;gap:0}
-.terms-grid>div{padding:10px 34px;border-left:1px solid #e3e3e3}
-.terms-grid>div:first-child{border-left:0;padding-left:0}
-.terms h2{font-size:clamp(1.6rem,3vw,2.4rem);font-weight:700;line-height:1.05}
-.big{font-stretch:125%;font-weight:800;font-size:clamp(2.6rem,5vw,4rem);line-height:1}
-.big small{font-size:.32em;font-weight:600;letter-spacing:.08em;color:var(--grey);margin-left:6px}
-.terms p{color:#555;margin-top:10px;font-size:.95rem}
-
-/* models */
-.models{background:var(--off);padding:110px 0}
-.sec-top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:34px}
-.sec-top h2{font-size:clamp(2rem,4.4vw,3.6rem);font-weight:700;line-height:1}
-.tabs{display:flex;gap:6px;flex-wrap:wrap}
-.tabs button{border:1px solid #cfcfcf;background:none;padding:10px 16px;font:600 .7rem 'Archivo',system-ui,sans-serif;font-stretch:125%;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:all .25s}
-.tabs button.on,.tabs button:hover{background:var(--black);color:#fff;border-color:var(--black)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#ddd;border:2px solid #ddd}
-.car-card{background:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:400px;transition:background .4s}
-.car-card.hide{display:none}
-.car-card .ph{height:220px;display:flex;align-items:flex-end;justify-content:center;padding:20px 26px 10px;background:linear-gradient(180deg,#fff,#f0f0ee)}
-.car-card .ph img{max-width:100%;max-height:100%;object-fit:contain;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
-.car-card .ph svg{width:82%;height:auto;stroke:#1b1b1b;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.75;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
-.car-card:hover .ph img,.car-card:hover .ph svg{transform:translateX(10px) scale(1.04)}
-.car-card .info{padding:24px 26px 28px;display:flex;flex-direction:column;flex:1}
-.car-card .brand{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--grey);font-weight:600}
-.car-card h3{font-stretch:125%;font-size:1.35rem;font-weight:700;text-transform:uppercase;margin:6px 0 4px;line-height:1.1}
-.car-card .type{font-size:.85rem;color:#666}
-.car-card .go{margin-top:auto;padding-top:22px;display:flex;align-items:center;gap:12px;font-stretch:125%;font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
-.car-card .go span{width:34px;height:34px;border:1px solid #bbb;border-radius:50%;display:grid;place-items:center;transition:all .3s}
-.car-card:hover .go span{background:var(--red);border-color:var(--red);color:#fff}
-.car-card::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--red);transition:width .5s}
-.car-card:hover::after{width:100%}
-.custom{margin-top:26px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:var(--black);color:#fff;padding:30px 34px}
-.custom p{font-size:1.05rem}.custom p b{font-stretch:125%;text-transform:uppercase}
-
-/* why */
-.why{background:var(--black);color:#fff;padding:120px 0}
-.why h2{font-size:clamp(2rem,4.4vw,3.6rem);font-weight:700;line-height:1;margin-bottom:56px}
-.why-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
-.why-grid div{padding:30px 28px 30px 0;border-bottom:1px solid var(--line)}
-.why-grid div:not(:nth-child(3n+1)){padding-left:28px;border-left:1px solid var(--line)}
-.why-grid .n{color:var(--red);font-stretch:125%;font-weight:700;font-size:.8rem;letter-spacing:.14em}
-.why-grid h4{font-stretch:125%;text-transform:uppercase;font-size:1.05rem;margin:10px 0 6px;font-weight:700}
-.why-grid p{color:#aaa;font-size:.92rem;line-height:1.6}
-
-/* story */
-.story{padding:120px 0;background:#fff}
-.story-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:center}
-.story h2{font-size:clamp(1.8rem,3.6vw,2.8rem);font-weight:700;line-height:1.05;margin:14px 0 20px}
-.story p{color:#444;line-height:1.75;margin-bottom:14px}
-.story .zh{color:#666}
-.read{display:inline-flex;align-items:center;gap:12px;margin-top:10px;font-stretch:125%;font-size:.74rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
-.read span{width:34px;height:34px;border:1px solid #999;border-radius:50%;display:grid;place-items:center;transition:all .3s}
-.read:hover span{background:var(--black);color:#fff}
-.story-visual{position:relative;background:radial-gradient(90% 80% at 50% 90%,#e9e9e7,#cfcfcc);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.story-visual img{width:84%;filter:drop-shadow(0 24px 24px rgba(0,0,0,.25))}
-.badge{position:absolute;left:24px;top:24px;background:var(--black);color:#fff;padding:14px 18px}
-.badge b{display:block;font-stretch:125%;font-size:1.8rem;line-height:1}
-.badge small{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
-
-/* tools */
-.tools{display:grid;grid-template-columns:1fr 1fr}
-.tool{position:relative;padding:80px 6%;color:#fff;min-height:320px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
-.tool:nth-child(1){background:linear-gradient(135deg,#7a0f0b,var(--red))}
-.tool:nth-child(2){background:linear-gradient(135deg,#1b1b1b,#3a3a3a)}
-.tool h3{font-stretch:125%;text-transform:uppercase;font-size:clamp(1.5rem,2.6vw,2.2rem);font-weight:700;line-height:1.05;margin:10px 0 14px}
-.tool p{opacity:.85;max-width:420px}
-.tool .btn-o{align-self:flex-start}
-.tool::before{content:"";position:absolute;right:-80px;top:-80px;width:280px;height:280px;border:60px solid rgba(255,255,255,.08);border-radius:50%;transition:transform 1s}
-.tool:hover::before{transform:scale(1.15) rotate(20deg)}
-
-/* contact */
-.contact{background:var(--black);color:#fff;padding:110px 0 40px}
-.contact-top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;padding-bottom:60px;border-bottom:1px solid var(--line)}
-.contact h2{font-size:clamp(2.2rem,5vw,4.2rem);font-weight:700;line-height:1}
-.contact p{color:#aaa;margin-top:14px;max-width:520px}
-.btn-r{display:inline-flex;align-items:center;gap:12px;background:var(--red);color:#fff;padding:18px 34px;font-stretch:125%;font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;transition:background .3s}
-.btn-r:hover{background:#fff;color:var(--black)}
-.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:30px;font-size:.78rem;color:#888;letter-spacing:.04em}
-.foot a:hover{color:#fff}
-.note{font-size:.72rem;color:#666;margin-top:16px;max-width:900px;line-height:1.6}
-.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(37,211,102,.6);transition:transform .3s}
-.wa:hover{transform:scale(1.08)}.wa svg{width:30px;height:30px;fill:#fff}
-
-/* reveal */
-.rv{opacity:0;transform:translateY(36px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
-.rv.in{opacity:1;transform:none}
-
-@media (max-width:1000px){
-  .terms-grid{grid-template-columns:1fr 1fr;row-gap:36px}
-  .terms-grid>div:nth-child(3){border-left:0;padding-left:0}
-  .grid{grid-template-columns:repeat(2,1fr)}
-  .why-grid{grid-template-columns:1fr 1fr}
-  .why-grid div,.why-grid div:not(:nth-child(3n+1)){padding:26px 20px 26px 0;border-left:0}
-  .why-grid div:nth-child(2n){padding-left:20px;border-left:1px solid var(--line)}
-  .story-grid,.tools{grid-template-columns:1fr}
-  .nav ul{position:fixed;inset:58px 0 auto;flex-direction:column;gap:0;background:var(--black);display:none}
-  .nav ul.open{display:flex}.nav ul a{display:block;padding:18px 5%}
-  .burger{display:block}.nav .right{display:none}
-}
-@media (max-width:620px){
-  .grid,.why-grid{grid-template-columns:1fr}
-  .why-grid div:nth-child(2n){padding-left:0;border-left:0}
-  .terms-grid{grid-template-columns:1fr}
-  .terms-grid>div{border-left:0;padding-left:0}
-  .hero-text{padding:0 5%}
-  .hero .car{bottom:16%}
-  .btn-o{padding:14px 34px}
-  .tool{padding:60px 7%}
-}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero .car{opacity:1;transform:translateX(-50%)}}
-</style>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 
@@ -311,23 +158,12 @@ const SIL={
  sport:'<svg viewBox="0 0 300 120"><path d="M14 92c0-10 4-16 14-18l46-10 40-22c10-5 20-7 32-7h40c14 0 26 6 36 16l18 18 30 6c8 2 12 8 12 17"/><path d="M110 46l18-14h50c10 0 18 4 24 12l4 6z"/><circle cx="76" cy="94" r="16"/><circle cx="232" cy="94" r="16"/><path d="M60 94H14M92 94h124M248 94h34"/></svg>',
  sedan:'<svg viewBox="0 0 300 120"><path d="M16 92V76c0-8 6-12 14-14l50-10 36-24c6-4 14-6 22-6h50c12 0 22 4 30 12l24 22 32 6c8 2 12 8 12 16v14"/><path d="M110 50l22-18h48v18M192 32l18 18"/><circle cx="78" cy="94" r="16"/><circle cx="232" cy="94" r="16"/><path d="M62 94H16M94 94h122M248 94h36"/></svg>'
 };
-const CARS=[
- ['Toyota','Alphard Z','Luxury MPV','mpv','alphard'],['Toyota','Alphard SC','Luxury MPV','mpv','alphard'],
- ['Toyota','Vellfire Z','Luxury MPV','mpv'],['Toyota','Vellfire ZG','Luxury MPV','mpv'],
- ['Lexus','LM500','Ultra-luxury MPV','mpv'],['Toyota','Harrier','Premium SUV','suv'],
- ['Toyota','Land Cruiser','Full-size 4x4 SUV','suv'],['Lexus','RX350','Luxury SUV','suv'],
- ['Lamborghini','Urus','Super SUV','suv'],['Toyota','GR Yaris','Hot hatch','sport'],
- ['Honda','Civic Type R','Performance hatchback','sport'],['Nissan','GT-R','Performance coupé','sport'],
- ['Maserati','MC20 Cielo','Convertible supercar','sport'],['Porsche','On request','Sports & SUV range','sport'],
- ['Mercedes-Benz','On request','Sedan & SUV range','sedan']
-];
-const WA='https://wa.me/60146551155?text=';
-document.getElementById('grid').innerHTML=CARS.map(([b,m,t,f,img])=>{
-  const sil=f==='sedan'?SIL.sedan:SIL[f];
-  const pic=img?`<img src="assets/cars/${img}.webp" alt="${b} ${m}" loading="lazy">`:sil;
-  const msg=encodeURIComponent(`Hi Sam, I'm interested in the ${b} ${m==='On request'?'(please share available models)':m}. Can you share price & auction options?`);
-  const cat=f==='sedan'?'suv':f;
-  return `<a class="car-card rv" data-f="${cat}" href="${WA+msg}" target="_blank" rel="noopener"><div class="ph">${pic}</div><div class="info"><div class="brand">${b}</div><h3>${m}</h3><div class="type">${t}</div><div class="go"><span>→</span>Enquire price</div></div></a>`}).join('');
+const CARS=[{"slug": "toyota-alphard-z", "b": "Toyota", "m": "Alphard Z", "t": "Luxury MPV", "f": "mpv", "n": 7, "min": 239, "cover": "assets/listings/toyota-alphard-z/00-c.webp"}, {"slug": "toyota-alphard-sc", "b": "Toyota", "m": "Alphard SC", "t": "Luxury MPV", "f": "mpv", "n": 9, "min": 129, "cover": "assets/listings/toyota-alphard-sc/00-c.webp"}, {"slug": "toyota-vellfire-z", "b": "Toyota", "m": "Vellfire Z", "t": "Luxury MPV", "f": "mpv", "n": 22, "min": 299, "cover": "assets/listings/toyota-vellfire-z/00-c.webp"}, {"slug": "toyota-vellfire-zg", "b": "Toyota", "m": "Vellfire ZG", "t": "Luxury MPV", "f": "mpv", "n": 2, "min": 143, "cover": "assets/listings/toyota-vellfire-zg/00-c.webp"}, {"slug": "lexus-lm500", "b": "Lexus", "m": "LM500", "t": "Ultra-luxury MPV", "f": "mpv", "n": 2, "min": 618, "cover": "assets/listings/lexus-lm500/00-c.webp"}, {"slug": "toyota-harrier", "b": "Toyota", "m": "Harrier", "t": "Premium SUV", "f": "suv", "n": 10, "min": 119, "cover": "assets/listings/toyota-harrier/00-c.webp"}, {"slug": "toyota-land-cruiser", "b": "Toyota", "m": "Land Cruiser", "t": "Full-size 4x4 SUV", "f": "suv", "n": 7, "min": 369, "cover": "assets/listings/toyota-land-cruiser/00-c.webp"}, {"slug": "lexus-rx350", "b": "Lexus", "m": "RX", "t": "Luxury SUV", "f": "suv", "n": 7, "min": 269, "cover": "assets/listings/lexus-rx350/00-c.webp"}, {"slug": "lamborghini-urus", "b": "Lamborghini", "m": "Urus", "t": "Super SUV", "f": "suv", "n": 3, "min": 1198, "cover": "assets/listings/lamborghini-urus/00-c.webp"}, {"slug": "toyota-yaris-gr", "b": "Toyota", "m": "GR Yaris", "t": "Hot hatch", "f": "sport", "n": 3, "min": 166, "cover": "assets/listings/toyota-yaris-gr/00-c.webp"}, {"slug": "honda-civic-type-r", "b": "Honda", "m": "Civic Type R", "t": "Performance hatchback", "f": "sport", "n": 6, "min": 219, "cover": "assets/listings/honda-civic-type-r/00-c.webp"}, {"slug": "nissan-gt-r", "b": "Nissan", "m": "GT-R", "t": "Performance coupé", "f": "sport", "n": 1, "min": 655, "cover": "assets/listings/nissan-gt-r/00-c.webp"}, {"slug": "maserati-mc20-cielo", "b": "Maserati", "m": "MC20 Cielo", "t": "Convertible supercar", "f": "sport", "n": 1, "min": 1380, "cover": "assets/listings/maserati-mc20-cielo/00-c.webp"}, {"slug": "porsche", "b": "Porsche", "m": "Range", "t": "Sports cars & SUVs", "f": "sport", "n": 6, "min": 320, "cover": "assets/listings/porsche/00-c.webp"}, {"slug": "mercedes-benz", "b": "Mercedes-Benz", "m": "Range", "t": "G-Class, sedans & more", "f": "suv", "n": 9, "min": 118, "cover": "assets/listings/mercedes-benz/00-c.webp"}];
+const fmt=p=>'RM '+p.toLocaleString('en-MY')+',xxx';
+document.getElementById('grid').innerHTML=CARS.map(c=>{
+  const pic=c.cover?`<div class="ph photo"><img src="${c.cover}" alt="${c.b} ${c.m} recon" loading="lazy"></div>`:`<div class="ph">${SIL[c.f]||SIL.sedan}</div>`;
+  const title=c.m==='Range'?c.b:c.m;
+  return `<a class="car-card rv" data-f="${c.f}" href="models/${c.slug}/"><div class="info" style="padding-bottom:6px"><div class="brand">${c.b}</div><h3>${title}</h3><div class="type">${c.t}</div></div>${pic}<div class="info" style="padding-top:16px"><div class="count"><b>${c.n} unit${c.n>1?'s':''}</b>${c.min?' · from '+fmt(c.min):''}</div><div class="go"><span>→</span>View listings</div></div></a>`}).join('');
 document.querySelectorAll('#tabs button').forEach(btn=>btn.onclick=()=>{
   document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x===btn));
   document.querySelectorAll('.car-card').forEach(c=>c.classList.toggle('hide',btn.dataset.f!=='all'&&c.dataset.f!==btn.dataset.f));
