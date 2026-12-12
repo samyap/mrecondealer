@@ -1,0 +1,50 @@
+/* MRECONDEALER: Bahasa Melayu and 中文 for the home page. Keys are the English text as it appears on the page.
+   Model and brand names stay as they are. */
+const D = (ms, zh) => ({ ms, zh });
+window.MR_DICT = {
+  'Models': D('Model', '车型'), 'Pre-Order': D('Pra-tempah', '预订'), 'Why Us': D('Kenapa kami', '为何选我们'), 'Calculator': D('Kalkulator', '计算器'), 'Contact': D('Hubungi', '联系'),
+  'WHATSAPP SAM →': D('WHATSAPP SAM →', 'WHATSAPP SAM →'), 'WHATSAPP US →': D('WHATSAPP KAMI →', 'WHATSAPP 我们 →'),
+  'Direct Import · Japan → Malaysia': D('Import terus · Jepun → Malaysia', '日本直接进口 → 马来西亚'),
+  'Pre-order your': D('Pra-tempah', '预订你的'), 'Discover models': D('Lihat model', '查看车型'),
+  'Pre-order service charge': D('Caj perkhidmatan pra-tempah', '预订服务费'),
+  'CASH': D('TUNAI', '现金'), 'LOAN': D('PINJAMAN', '贷款'), 'TRADE-IN': D('TRADE-IN', '以旧换新'),
+  'Pay in cash and enjoy a 0% service charge.': D('Bayar tunai dan nikmati caj perkhidmatan 0%.', '现金付款，服务费 0%。'),
+  'Only 3% service charge with loan financing.': D('Hanya 3% caj perkhidmatan dengan pinjaman.', '贷款购买，服务费只需 3%。'),
+  'Trade in your current car towards your next one.': D('Trade-in kereta sekarang untuk kereta seterusnya.', '用现有的车折抵下一辆车。'),
+  'The line-up': D('Barisan model', '车型阵容'), 'Models we import': D('Model yang kami import', '我们进口的车型'),
+  'All': D('Semua', '全部'), 'MPV': D('MPV', 'MPV'), 'SUV': D('SUV', 'SUV'), 'Performance': D('Prestasi', '性能车'),
+  'Looking for another model?': D('Cari model lain?', '想找其他车型？'), 'We source recon and auction cars from Japan on request.': D('Kami carikan kereta recon dan lelongan dari Jepun atas permintaan.', '我们可按需从日本搜寻进口车及拍卖车。'),
+  'Request a car →': D('Minta kereta →', '指定车型 →'),
+  'Why MRECONDEALER': D('Kenapa MRECONDEALER', '为何选择 MRECONDEALER'),
+  'Original auction report': D('Laporan lelongan asal', '原版拍卖报告'), "See the car's original Japanese auction report before you commit.": D('Lihat laporan lelongan asal Jepun sebelum anda membuat keputusan.', '下订前先看日本原版拍卖报告。'),
+  'Original mileage': D('Perbatuan asal', '原装里程'), 'No mileage adjustment. What the report says is what you drive.': D('Tiada ubah suai perbatuan. Apa dalam laporan, itulah yang anda pandu.', '不调里程，报告写多少就是多少。'),
+  'Full duty tax paid': D('Duti cukai dibayar penuh', '全额税务已缴'), 'All import duties settled, so there are no surprises later.': D('Semua duti import dijelaskan, tiada kejutan kemudian.', '所有进口税已缴清，之后没有意外。'),
+  'No hidden charges': D('Tiada caj tersembunyi', '没有隐藏收费'), 'Clear pricing from quote to handover.': D('Harga jelas dari sebut harga hingga serahan.', '从报价到交车，价格清楚。'),
+  'Transparent AP report': D('Laporan AP yang telus', '透明的 AP 文件'), 'Approved Permit documents shared openly with you.': D('Dokumen Permit Diluluskan dikongsi secara terbuka.', 'AP 进口准证文件公开给你看。'),
+  'Strong bank connections': D('Hubungan bank yang kukuh', '银行关系良好'), 'We help you apply for financing with our banking partners.': D('Kami bantu anda memohon pembiayaan dengan rakan bank kami.', '我们协助你向合作银行申请贷款。'),
+  'Competitive prices': D('Harga kompetitif', '价格有竞争力'), 'Direct import keeps your price close to the market rate.': D('Import terus memastikan harga hampir dengan kadar pasaran.', '直接进口，价格贴近市场价。'),
+  'Trade-in accepted': D('Trade-in diterima', '接受以旧换新'), 'Use your current car as part payment.': D('Gunakan kereta sekarang sebagai sebahagian bayaran.', '用现有的车抵部分车款。'),
+  'Matched to your lifestyle': D('Sesuai dengan gaya hidup anda', '配合你的生活方式'), "Tell us how you drive and who you carry. We'll suggest the right car.": D('Beritahu kami cara anda memandu dan siapa penumpangnya. Kami cadangkan kereta yang sesuai.', '告诉我们你的用车习惯和乘客，我们推荐合适的车。'),
+  'Step height': D('Ketinggian tangga', '踏板高度'), 'Feature · 4th-gen Alphard / Vellfire': D('Ciri · Alphard / Vellfire generasi ke-4', '特色 · 第四代 Alphard / Vellfire'),
+  'Easier boarding for the whole family': D('Lebih mudah naik untuk seisi keluarga', '全家上下车更方便'),
+  'The 4th-generation Alphard and Vellfire come with an electric side step (Universal Step). When the sliding door opens, it lowers to about 220 mm from the ground, making it easier for elderly passengers and children to get in.':
+    D('Alphard dan Vellfire generasi ke-4 dilengkapi tangga sisi elektrik (Universal Step). Apabila pintu gelongsor dibuka, ia turun kira-kira 220 mm dari tanah, memudahkan warga emas dan kanak-kanak naik.', '第四代埃尔法／威尔法配备电动踏板（Universal Step），侧滑门开启时自动降至离地约 220 毫米，方便长辈与小孩上下车。'),
+  'Read our blog': D('Baca blog kami', '阅读博客'), 'Plan your budget': D('Rancang bajet anda', '规划预算'),
+  'Estimate your monthly instalment, insurance and road tax before you pre-order.': D('Anggarkan ansuran bulanan, insurans dan cukai jalan sebelum pra-tempah.', '预订前先估算月供、保险和路税。'),
+  'Open calculator': D('Buka kalkulator', '打开计算器'), 'News & stock updates': D('Berita & stok terkini', '新闻与库存更新'),
+  'Model guides, new arrivals and clearance offers.': D('Panduan model, ketibaan baharu dan tawaran penjelasan stok.', '车型介绍、新到货与清仓优惠。'), 'Read the blog': D('Baca blog', '阅读博客'),
+  'Talk to Sam': D('Bercakap dengan Sam', '找 Sam 聊聊'), 'Talk to us': D('Bercakap dengan kami', '和我们聊聊'),
+  "Tell us the model, budget and timeline. We'll check Japan auction stock and send you options with reports.": D('Beritahu kami model, bajet dan tempoh. Kami semak stok lelongan Jepun dan hantar pilihan berserta laporan.', '告诉我们车型、预算和时间，我们查看日本拍卖库存，附上报告发给你。'),
+  '· Website by': D('· Laman web oleh', '· 网站制作：'),
+  'Car photos are for illustration. Availability, specifications and prices depend on the actual unit sourced from Japan. Loans are subject to bank approval. Brand and model names belong to their respective owners.':
+    D('Foto kereta untuk ilustrasi. Ketersediaan, spesifikasi dan harga bergantung pada unit sebenar dari Jepun. Pinjaman tertakluk kepada kelulusan bank. Nama jenama dan model milik pemilik masing-masing.', '车辆照片仅供参考。供货、配置与价格以实际从日本采购的车辆为准。贷款须经银行批准。品牌与车型名称归各自所有者。'),
+  'View listings': D('Lihat senarai', '查看车源'),
+  'Luxury MPV': D('MPV mewah', '豪华 MPV'), 'Ultra-luxury MPV': D('MPV ultra-mewah', '顶级豪华 MPV'), 'Premium SUV': D('SUV premium', '高级 SUV'), 'Full-size 4x4 SUV': D('SUV 4x4 bersaiz penuh', '全尺寸 4x4 SUV'),
+  'Luxury SUV': D('SUV mewah', '豪华 SUV'), 'Super SUV': D('SUV super', '超级 SUV'), 'Hot hatch': D('Hatchback prestasi', '高性能掀背车'), 'Performance hatchback': D('Hatchback prestasi', '高性能掀背车'),
+  'Performance coupé': D('Coupé prestasi', '高性能跑车'), 'Convertible supercar': D('Superkereta boleh tukar', '敞篷超跑'), 'Sports cars & SUVs': D('Kereta sport & SUV', '跑车与 SUV'), 'G-Class, sedans & more': D('G-Class, sedan & lain-lain', 'G-Class、轿车等'),
+};
+window.MR_PATTERNS = [
+  [/^(\d+) units?$/, (l, m) => (l === 'zh' ? m[1] + ' 辆' : m[1] + ' unit')],
+  [/^· from (RM [\d,]+,xxx)$/, (l, m) => (l === 'zh' ? ' · ' + m[1] + ' 起' : ' · dari ' + m[1])],
+  [/^WhatsApp ([\d\- ]+) →$/, (l, m) => 'WhatsApp ' + m[1] + ' →'],
+];

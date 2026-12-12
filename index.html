@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>if(/[?&]d=/.test(location.search))document.documentElement.classList.add("mz-wait")</script><style>.mz-wait body{opacity:0}</style>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MRECONDEALER | Direct Import Pre-Order Recon Cars Malaysia | Alphard, Vellfire, Lexus</title>
@@ -14,7 +15,7 @@
 <meta name="theme-color" content="#0e0e0e">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,300..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,300..800&family=Noto+Sans+SC:wght@500;700;900&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
@@ -27,6 +28,7 @@
 }
 </script>
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/fx.css?v=1">
 </head>
 <body>
 
@@ -40,6 +42,7 @@
       <li><a href="#tools">Calculator</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
+    <div class="lang" role="group" aria-label="Language"><button data-l="en">EN</button><button data-l="ms">BM</button><button data-l="zh">中文</button></div>
     <a class="right" href="https://wa.me/60146551155?text=Hi%20Sam%2C%20I%27m%20interested%20in%20a%20recon%20car" target="_blank" rel="noopener">WHATSAPP SAM →</a>
     <button class="burger" aria-label="Menu" onclick="menu.classList.toggle('open')">☰</button>
   </div>
@@ -49,21 +52,24 @@
 <!-- HERO -->
 <section class="hero" id="top">
   <div class="glow"></div><div class="floor"></div>
+  <svg class="blob" viewBox="0 0 200 200" aria-hidden="true"><path id="blobPath"/></svg>
+  <canvas id="dust" aria-hidden="true"></canvas>
   <div class="hero-text">
     <div class="kicker">Direct Import · Japan → Malaysia</div>
     <h1 class="wide">Pre-order your<br><span class="rot" id="rot">Alphard</span></h1>
     <a class="btn-o" href="#models">Discover models</a>
   </div>
-  <div class="car" aria-hidden="true"><img src="assets/cars/alphard.webp" alt=""><img class="refl" src="assets/cars/alphard.webp" alt=""></div>
+  <div class="car" id="car" aria-hidden="true"><img src="assets/cars/alphard.webp" alt=""><img class="refl" src="assets/cars/alphard.webp" alt=""></div>
+  <div class="beam" id="beam" aria-hidden="true"></div>
   <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i></div>
 </section>
 
 <!-- PRE-ORDER TERMS -->
 <section class="terms" id="preorder">
   <div class="wrap terms-grid">
-    <div class="rv"><div class="kicker" style="color:var(--red)">Pre-order service charge</div><h2 class="wide" style="margin-top:12px">Simple.<br>Transparent.</h2></div>
-    <div class="rv"><div class="big">0%<small>CASH</small></div><p>Pay in cash and enjoy a 0% service charge.</p></div>
-    <div class="rv"><div class="big">3%<small>LOAN</small></div><p>Only 3% service charge with loan financing.</p></div>
+    <div class="rv"><div class="kicker" style="color:var(--red)">Pre-order service charge</div><h2 class="wide kt" id="simpleH" style="margin-top:12px" data-ms="Mudah.<br>Telus." data-zh="简单。<br>透明。">Simple.<br>Transparent.</h2></div>
+    <div class="rv"><div class="big"><span class="cnt" data-from="9" data-to="0">0</span>%<small>CASH</small></div><p>Pay in cash and enjoy a 0% service charge.</p></div>
+    <div class="rv"><div class="big"><span class="cnt" data-from="0" data-to="3">3</span>%<small>LOAN</small></div><p>Only 3% service charge with loan financing.</p></div>
     <div class="rv"><div class="big">✓<small>TRADE-IN</small></div><p>Trade in your current car towards your next one.</p></div>
   </div>
 </section>
@@ -72,7 +78,7 @@
 <section class="models" id="models">
   <div class="wrap">
     <div class="sec-top">
-      <div><div class="kicker rv" style="color:var(--red)">The line-up</div><h2 class="wide rv" style="margin-top:12px">Models we import</h2></div>
+      <div><div class="kicker rv" style="color:var(--red)">The line-up</div><h2 class="wide rv kt" id="modelsH" style="margin-top:12px">Models we import</h2></div>
       <div class="tabs rv" id="tabs">
         <button class="on" data-f="all">All</button><button data-f="mpv">MPV</button><button data-f="suv">SUV</button><button data-f="sport">Performance</button>
       </div>
@@ -86,8 +92,8 @@
 <section class="why" id="why">
   <div class="wrap">
     <div class="kicker rv" style="color:var(--red);margin-bottom:12px">Why MRECONDEALER</div>
-    <h2 class="wide rv">Buy recon<br>with confidence</h2>
-    <div class="why-grid">
+    <h2 class="wide kt" id="whyH" data-ms="Beli recon<br>dengan yakin" data-zh="放心购买<br>进口车">Buy recon<br>with confidence</h2>
+    <div class="why-wrap" id="whyWrap"><div class="why-grid" id="whyGrid">
       <div class="rv"><span class="n">01</span><h4>Original auction report</h4><p>See the car's original Japanese auction report before you commit.</p></div>
       <div class="rv"><span class="n">02</span><h4>Original mileage</h4><p>No mileage adjustment. What the report says is what you drive.</p></div>
       <div class="rv"><span class="n">03</span><h4>Full duty tax paid</h4><p>All import duties settled, so there are no surprises later.</p></div>
@@ -97,19 +103,20 @@
       <div class="rv"><span class="n">07</span><h4>Competitive prices</h4><p>Direct import keeps your price close to the market rate.</p></div>
       <div class="rv"><span class="n">08</span><h4>Trade-in accepted</h4><p>Use your current car as part payment.</p></div>
       <div class="rv"><span class="n">09</span><h4>Matched to your lifestyle</h4><p>Tell us how you drive and who you carry. We'll suggest the right car.</p></div>
-    </div>
+    </div></div>
+    <div class="wbar" aria-hidden="true"><i id="wbar"></i></div>
   </div>
 </section>
 
 <!-- STORY -->
-<section class="story">
+<section class="story" id="story">
   <div class="wrap story-grid">
-    <div class="story-visual rv"><img src="assets/cars/alphard.webp" alt="Toyota Alphard 4th generation" loading="lazy"><div class="badge"><b>~220mm</b><small>Step height</small></div></div>
+    <div class="story-visual rv" id="storyV"><img id="storyCar" src="assets/cars/alphard.webp" alt="Toyota Alphard 4th generation" loading="lazy"><div class="step" aria-hidden="true"><i id="stepBar"></i></div><div class="badge"><b>~<span id="mm">220</span>mm</b><small>Step height</small></div></div>
     <div class="rv">
       <div class="kicker" style="color:var(--red)">Feature · 4th-gen Alphard / Vellfire</div>
-      <h2 class="wide">Easier boarding for the whole family</h2>
+      <h2 class="wide kt" id="storyH">Easier boarding for the whole family</h2>
       <p>The 4th-generation Alphard and Vellfire come with an electric side step (Universal Step). When the sliding door opens, it lowers to about 220&nbsp;mm from the ground, making it easier for elderly passengers and children to get in.</p>
-      <p class="zh">第四代埃尔法／威尔法配备电动踏板（Universal Step），侧滑门开启时自动降至离地约 220 毫米，方便长辈与小孩上下车。</p>
+      <p class="zh" data-noi18n>第四代埃尔法／威尔法配备电动踏板（Universal Step），侧滑门开启时自动降至离地约 220 毫米，方便长辈与小孩上下车。</p>
       <a class="read" href="https://midzone-recon.blogspot.com/" target="_blank" rel="noopener">Read our blog <span>→</span></a>
     </div>
   </div>
@@ -119,13 +126,13 @@
 <section class="tools" id="tools">
   <a class="tool" href="https://midzone-lifestyle-recon-calculator.base44.app" target="_blank" rel="noopener">
     <div class="kicker">Plan your budget</div>
-    <h3>Insurance, road tax<br>&amp; loan calculator</h3>
+    <h3 data-ms="Kalkulator insurans,<br>cukai jalan &amp; pinjaman" data-zh="保险、路税<br>与贷款计算器">Insurance, road tax<br>&amp; loan calculator</h3>
     <p>Estimate your monthly instalment, insurance and road tax before you pre-order.</p>
     <span class="btn-o">Open calculator</span>
   </a>
   <a class="tool" href="https://midzone-recon.blogspot.com/" target="_blank" rel="noopener">
     <div class="kicker">News &amp; stock updates</div>
-    <h3>Latest from<br>the blog</h3>
+    <h3 data-ms="Terkini dari<br>blog kami" data-zh="博客<br>最新文章">Latest from<br>the blog</h3>
     <p>Model guides, new arrivals and clearance offers.</p>
     <span class="btn-o">Read the blog</span>
   </a>
@@ -134,18 +141,20 @@
 
 <!-- CONTACT -->
 <footer class="contact" id="contact">
+  <svg class="wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path id="wavePath"/></svg>
+  <canvas id="sparks" aria-hidden="true"></canvas>
   <div class="wrap">
     <div class="contact-top">
       <div>
-        <div class="kicker" style="color:var(--red);margin-bottom:12px">Talk to Sam</div>
-        <h2 class="wide rv">Find your<br>next car</h2>
+        <div class="kicker" id="talkTo" style="color:var(--red);margin-bottom:12px">Talk to Sam</div>
+        <h2 class="wide kt" id="contactH" data-ms="Cari kereta<br>anda seterusnya" data-zh="找到你的<br>下一辆车">Find your<br>next car</h2>
         <p>Tell us the model, budget and timeline. We'll check Japan auction stock and send you options with reports.</p>
       </div>
       <a class="btn-r" href="https://wa.me/60146551155?text=Hi%20Sam%2C%20I%27d%20like%20to%20pre-order%20a%20recon%20car" target="_blank" rel="noopener">WhatsApp 014-655 1155 →</a>
     </div>
     <div class="foot">
       <div>© <span id="yr">2026</span> MRECONDEALER</div>
-      <div><a href="tel:+60146551155">014-655 1155</a> · Website by <a href="https://midzone.lifestyle/" target="_blank" rel="noopener" style="color:#fff">Midzone Lifestyle</a></div>
+      <div><a href="tel:+60146551155" id="phone">014-655 1155</a> · Website by <a href="https://midzone.lifestyle/" target="_blank" rel="noopener" style="color:#fff">Midzone Lifestyle</a></div>
     </div>
     <p class="note">Car photos are for illustration. Availability, specifications and prices depend on the actual unit sourced from Japan. Loans are subject to bank approval. Brand and model names belong to their respective owners.</p>
   </div>
@@ -181,5 +190,25 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return
   e.target.style.transitionDelay=(Math.max(sib.indexOf(e.target),0)%3)*.1+'s';e.target.classList.add('in');io.unobserve(e.target)}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 </script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="fx-kit.js?v=5"></script>
+<script src="assets/i18n.js?v=1"></script>
+<script src="assets/fx.js?v=1"></script>
+<script>
+/* Midzone demo personaliser settings: open with ?d=<demo code> to show one prospect's details (see personalize.js) */
+window.MZ_DEMO = {
+  api: ["https://go.midzone.lifestyle/api/public/demo", "https://midzone-backoffice.pages.dev/api/public/demo"],
+  brands: ["MRECONDEALER"],
+  logoText: "header .logo",
+  logoTextStyle: "font-stretch:110%;font-size:clamp(13px,3.2vw,17px);line-height:1.1;max-width:min(44vw,360px);display:inline-block",
+  phone: "#phone",
+  barFixed: true,
+  langButtons: '.lang button[data-l="{l}"]',
+  // in a prospect's demo the "Sam" lines speak for their business instead
+  onReady: function () { document.getElementById('talkTo').textContent = 'Talk to us'; document.querySelector('header .right').textContent = 'WHATSAPP US →'; }
+};
+</script>
+<script src="personalize.js?v=7"></script>
 </body>
 </html>

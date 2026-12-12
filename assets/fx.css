@@ -1,0 +1,55 @@
+/* Scroll effects, languages and demo bar for the home page (paired with assets/fx.js) */
+header{top:var(--mzbar,0px)}
+@media (min-width:1001px){.nav ul{margin-left:40px}}
+.lang{display:flex;flex:none;border:1px solid rgba(255,255,255,.45);padding:2px;font:600 .66rem 'Archivo',system-ui,sans-serif;letter-spacing:.06em;margin-left:auto;margin-right:22px}
+.lang button{background:none;border:0;color:#fff;padding:5px 9px;cursor:pointer;opacity:.7}
+.lang button.on{background:#fff;color:var(--black);opacity:1}
+@media (max-width:1000px){.lang{margin-right:10px}.nav ul{top:calc(58px + var(--mzbar,0px))}}
+.logo small{display:block;font-size:.62em;font-weight:500;letter-spacing:.12em;color:#aaa}
+:lang(zh) body{font-family:'Archivo','Noto Sans SC',system-ui,sans-serif}
+:lang(zh) .wide,:lang(zh) .kicker{letter-spacing:.04em}
+:lang(zh) .story .zh{display:none}
+
+/* hero: morphing red glow, floating dust, the car drives at you, a white beam opens the next section */
+.hero .blob{position:absolute;left:0;right:0;margin:0 auto;bottom:22%;transform:translateY(50%);width:min(900px,110vw);filter:blur(40px);opacity:.55;pointer-events:none}
+.hero .blob path{fill:rgba(215,38,30,.55)}
+#dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.hero .car{scale:var(--s,1);translate:0 var(--ty,0px);z-index:1}
+.beam{position:absolute;inset:0;background:#fff;z-index:4;clip-path:circle(0% at 50% 72%);pointer-events:none}
+.kt .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em;margin-bottom:-.06em}.kt .wi{display:inline-block}
+
+/* models: cards pop in */
+.fx .car-card.rv{transform:translateY(40px) scale(.9)}
+.fx .car-card.rv.in{transform:none;transition:opacity .7s ease,transform .8s cubic-bezier(.34,1.5,.64,1)}
+
+/* why: liquid edge from the models section; the nine reasons slide sideways on wide screens */
+.why{position:relative}
+.why .wave{position:absolute;top:-1px;left:0;width:100%;height:90px;transform:scaleY(-1)}
+.why .wave path{fill:var(--off)}
+.wbar{height:2px;background:var(--line);margin-top:34px;position:relative;display:none}
+.wbar i{position:absolute;inset:0;background:var(--red);transform-origin:left;transform:scaleX(0)}
+@media (min-width:1001px){
+  .fx .why{height:100vh;padding:0;display:flex;align-items:center;overflow:hidden}
+  .fx .why .wrap{width:100%;padding-left:5vw}
+  .fx .why h2{margin-bottom:40px}
+  .fx .why-wrap{overflow:visible}
+  .fx .why-grid{display:flex;width:max-content;border-top:0}
+  .fx .why-grid div,.fx .why-grid div:not(:nth-child(3n+1)){width:330px;flex:none;padding:30px 34px;border:0;border-left:1px solid var(--line);border-top:1px solid var(--line)}
+  .fx .why-grid .n{font-size:2.6rem;display:block;line-height:1}
+  .fx .wbar{display:block;width:90vw}
+}
+
+.fx .why-grid > div.rv{transition:none}
+
+/* story: dimension line drops to the floor while the step height counts up */
+.story-visual{overflow:hidden}
+.story-visual .step{position:absolute;right:12%;bottom:12%;width:2px;height:34%;transform-origin:top}
+.story-visual .step i{position:absolute;inset:0;background:var(--red);transform-origin:top;transform:scaleY(var(--k,1))}
+.story-visual .step::before,.story-visual .step::after{content:"";position:absolute;left:-8px;width:18px;height:2px;background:var(--red)}
+.story-visual .step::before{top:0}.story-visual .step::after{bottom:0;opacity:var(--k,1)}
+
+/* contact: headline sets word by word, red sparks */
+.contact{position:relative;overflow:hidden}
+#sparks{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.contact .wrap{position:relative;z-index:1}
+.contact .wave{display:none}
